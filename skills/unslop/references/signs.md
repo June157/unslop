@@ -20,6 +20,7 @@ Go through every group and note each sign you find with where it lives. Each lin
 - Too many sizes and weights on one screen → a few sizes from the scale, weights 400 and 500
 - Numbers in mixed formats, like `$48,210` next to `$124,860.40`, or `07` → one format, tabular figures
 - Negative letter spacing on small text → zero or slightly positive
+- Japanese text set in a Latin-only stack, at Latin line heights or with negative tracking → the Japanese text section of the tokens
 - Italic used for emphasis → color or weight instead
 
 ## Icons

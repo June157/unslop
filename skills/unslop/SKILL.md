@@ -121,6 +121,7 @@ If the product already has a real brand, like a logo file, a color or a typeface
 - Small text never gets negative letter spacing. Readability on small text means bigger, a bit bolder or slightly looser. Tight tracking is only for large display text.
 - Numbers use `tabular-nums` and one format across the screen. If one figure is `$48,210`, the next is not `$124,860.40`.
 - No italic for emphasis.
+- When the screen has Japanese text, the families, line heights, letter spacing and line breaks come from the Japanese text section of the tokens.
 
 ## 6. Layout
 
@@ -224,6 +225,7 @@ It adds a few minutes, so make it only when the user wants it.
 - [ ] No emoji left in the interface
 - [ ] One icon set at one size and stroke
 - [ ] Type chosen for the character, weights 400 to 600, no uppercase tracked labels, no italic, no negative tracking on small text
+- [ ] Japanese text: every stack ends with a loaded Japanese family, line heights from the Japanese table, no negative tracking
 - [ ] No exclamation marks, no trailing periods on short strings, no greeting headline, no unverified claims
 - [ ] Numbers in one format with tabular figures
 - [ ] Nested radii add up
