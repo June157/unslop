@@ -37,6 +37,7 @@ Which visual styles tend to work, and which fail, is in [references/visuals.md](
    - Only a screenshot? Rebuild the screen as one static HTML file first, matching it closely, and treat that as the original.
    - In both cases the result is a redesigned page in code that the user can hand to whoever owns the real site, so say that in the report.
 2. **Audit.** Go through [references/signs.md](references/signs.md) and list every sign you find, one line each with where it lives. If the screen is in Arabic, Persian, Urdu or Hebrew, or should be, read [references/rtl.md](references/rtl.md) first. Its rules win where they differ from the passes.
+   - If the screen has Japanese text, or should, read [references/japanese.md](references/japanese.md) first. Its rules win where they differ from the passes and the tokens.
 3. **Decide how much to change.** Read the audit honestly before planning anything.
    - **Heavy slop**, many signs across color, type, icons and copy. Run the full process below.
    - **Light slop**, a screen that is mostly designed with a few signs left. Polish mode. Fix only what the audit found, take the direction from the existing brand instead of inventing a new one, and keep the palette, type, layout and visual. Bigger ideas, like a moment that is missing or a scene for the hero, go into the report as suggestions, not changes.
@@ -121,7 +122,7 @@ If the product already has a real brand, like a logo file, a color or a typeface
 - Small text never gets negative letter spacing. Readability on small text means bigger, a bit bolder or slightly looser. Tight tracking is only for large display text.
 - Numbers use `tabular-nums` and one format across the screen. If one figure is `$48,210`, the next is not `$124,860.40`.
 - No italic for emphasis.
-- When the screen has Japanese text, the families, line heights, letter spacing and line breaks come from the Japanese text section of the tokens.
+- When the screen has Japanese text, the families, line heights, letter spacing and line breaks come from [references/japanese.md](references/japanese.md).
 
 ## 6. Layout
 
@@ -226,7 +227,7 @@ It adds a few minutes, so make it only when the user wants it.
 - [ ] One icon set at one size and stroke
 - [ ] Type chosen for the character, weights 400 to 600, no uppercase tracked labels, no italic, no negative tracking on small text
 - [ ] Right to left screens follow [references/rtl.md](references/rtl.md): `dir` and `lang` set, logical properties, the layout mirrored, directional icons flipped, mixed text isolated, one digit system, zero letter spacing on Arabic
-- [ ] Japanese text: every stack ends with a loaded Japanese family, line heights from the Japanese table, no negative tracking
+- [ ] Japanese text follows [references/japanese.md](references/japanese.md): every stack ends with a loaded Japanese family, line heights from its table, no negative tracking
 - [ ] No exclamation marks, no trailing periods on short strings, no greeting headline, no unverified claims
 - [ ] Numbers in one format with tabular figures
 - [ ] Nested radii add up

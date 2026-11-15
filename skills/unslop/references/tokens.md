@@ -83,6 +83,8 @@ A display serif belongs to large headlines only, never to labels or buttons.
 
 For Arabic, Persian, Urdu and Hebrew, the families and sizes are in [rtl.md](rtl.md). The letter spacing values below are for Latin only.
 
+For Japanese text, the families, line heights and letter spacing are in [japanese.md](japanese.md).
+
 ## Type scale
 
 | Use | Size | Line height | Weight |
@@ -97,34 +99,6 @@ For Arabic, Persian, Urdu and Hebrew, the families and sizes are in [rtl.md](rtl
 | Hero headline | 56 to 72 desktop, 36 to 44 mobile | 1.02 to 1.08 | 400 to 500 |
 
 Letter spacing is 0 for anything under 16px, slightly positive like 0.01em is fine for small muted text. Display text from 40px can go to -0.02em, and from 56px to -0.03em.
-
-## Japanese text
-
-When the screen has Japanese text, like `lang="ja"` or kana and kanji in the copy, these values replace the families, line heights and letter spacing above. Sizes, weights and the rest of the tokens stay.
-
-Families. Every font stack that can hold Japanese ends with a Japanese family before the generic one, including the mono and display stacks. A Latin family from the table may lead the stack for Latin letters and figures, and the Japanese family after it sets every kana and kanji. A Japanese family the project already uses stays in its stacks.
-
-| Character | Japanese family | Headline partner |
-| --- | --- | --- |
-| Precise, technical, calm | Noto Sans JP, IBM Plex Sans JP | none |
-| Warm, friendly, human | Zen Kaku Gothic New, M PLUS 2 | Zen Old Mincho for the hero headline only |
-| Editorial, literary, crafted | Noto Sans JP | Noto Serif JP or Shippori Mincho for headlines |
-| Playful, bold | M PLUS Rounded 1c, Zen Maru Gothic | none |
-
-A stack reads like `"Geist", "Noto Sans JP", sans-serif` for the interface and `"Geist Mono", "Noto Sans JP", monospace` for figures and meta. The Japanese family is loaded, from Google Fonts with only the weights in use and `display=swap`, or the stack is the system one, `"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif`. A family named in a stack and never loaded leaves the look to whatever each device has.
-
-| Use | Line height |
-| --- | --- |
-| Body, descriptions, hero subhead | 1.7 to 1.8 |
-| Secondary text, captions, small labels, list rows | 1.6 |
-| Card and section titles | 1.5 |
-| Page title | 1.4 |
-| Hero headline | 1.3 to 1.4 |
-| Lines of figures only | the values above |
-
-Letter spacing on Japanese text is 0 at every size, and 0.02 to 0.04em is fine for headlines. Never negative. To tighten a Japanese headline, use `font-feature-settings: "palt"` on the headline only. The negative values above stay for lines of Latin letters and figures only.
-
-Line breaks. Body text gets `line-break: strict`. A headline breaks between phrases, never inside a word, with `<br>` at the phrase break or `word-break: auto-phrase` and `text-wrap: balance`. Body lines stay within about 40 characters, so a text column is at most around `40em` wide.
 
 ## Radius
 
