@@ -1,6 +1,6 @@
 # Japanese text
 
-Rules for screens with Japanese text, like `lang="ja"` or kana and kanji in the copy. Read this before the passes when the screen has Japanese text, or when the user asks for a Japanese version. Where a rule here differs from the passes or the tokens, this one wins. Sizes, weights and the rest of the tokens stay.
+Rules for screens with Japanese text, like `lang="ja"` or kana and kanji in the copy. Read [cjk.md](cjk.md) first, then this file, when the screen has Japanese text or when the user asks for a Japanese version. This file adds values for Japanese. Where it differs from cjk.md, the passes or the tokens, this one wins: the families, line heights, letter spacing and line breaks here replace the ones there. Weights follow cjk.md, and sizes and the rest of the tokens stay.
 
 ## Families
 

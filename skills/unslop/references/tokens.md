@@ -83,7 +83,7 @@ A display serif belongs to large headlines only, never to labels or buttons.
 
 For Arabic, Persian, Urdu and Hebrew, the families and sizes are in [rtl.md](rtl.md). The letter spacing values below are for Latin only.
 
-For Japanese text, the families, line heights and letter spacing are in [japanese.md](japanese.md).
+For Korean, Japanese and Chinese, the families, weights and line heights are in [cjk.md](cjk.md). The weights and line heights below are for Latin.
 
 ## Type scale
 
